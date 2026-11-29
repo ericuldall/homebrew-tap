@@ -1,6 +1,6 @@
 cask "weker" do
-  version "0.1.1"
-  sha256 "c96b2647be816cd5b511c8d6101563b8cf1a05c40e18eb3cb30480d3cf060321"
+  version "0.1.2"
+  sha256 "d7f0fd8474596f4b109fa29545932819f13cfbf7c2b0728560f5b47e35cde49f"
 
   url "https://github.com/ericuldall/homebrew-tap/releases/download/weker-v#{version}/Weker-#{version}.zip"
   name "Weker"
